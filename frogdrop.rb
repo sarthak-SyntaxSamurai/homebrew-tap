@@ -1,6 +1,6 @@
 cask "frogdrop" do
-  version "1.1.0"
-  sha256 "963bd6bf2317f0f0258ad35b5a26cd51ad8912cb8ee75e09ec30ad9a47556da3"
+  version "1.4.0"
+  sha256 "de1482a1356bc22c7eac84aabd52723924636a02b4d1a21d7011b13f6bebad62"
 
   url "https://github.com/sarthak-SyntaxSamurai/FrogDrop/releases/download/v#{version}/FrogDrop.dmg"
   name "FrogDrop"
